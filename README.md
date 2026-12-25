@@ -1,6 +1,6 @@
 # NovaShop E-Commerce App
 
-Full stack storefront built with Node.js, Express, and EJS. The GitHub repository name is historical; the current implementation is not Django.
+Full stack storefront built with Node.js, Express, and EJS.
 
 ## Features
 - Product catalog and product details

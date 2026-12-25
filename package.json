@@ -1,8 +1,8 @@
 {
-  "name": "novashop-django-ecommerce",
+  "name": "novashop-ecommerce",
   "version": "1.0.0",
   "type": "module",
-  "description": "Production-ready e-commerce store with catalog, cart, checkout, auth, blog, contact, and API",
+  "description": "E-commerce storefront with catalog, cart, checkout, auth, blog, contact, and API",
   "main": "server.js",
   "scripts": {
     "dev": "node server.js",
